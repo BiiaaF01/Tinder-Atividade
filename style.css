@@ -1,0 +1,174 @@
+body {
+    background: #fff0f6;
+    color: #222;
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background: #ff5864;
+    color: #fff;
+    padding: 22px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.logo img {
+    width: 110px;
+}
+.menu {
+    display: flex;
+    gap: 22px;
+}
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 18px;
+    border-radius: 20px;
+    transition: background 0.3s;
+}
+.menu a:hover {
+    background: #ff7a8a;
+}
+
+.main {
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 0;
+}
+.title {
+    text-align: center;
+    margin-bottom: 32px;
+}
+.title h2 {
+    font-size: 48px;
+    color: #ff5864;
+    margin-bottom: 12px;
+}
+.title p {
+    font-size: 22px;
+    color: #444;
+}
+.title p a {
+    color: #ff5864;
+    text-decoration: underline;
+}
+
+.cards {
+    display: flex;
+    gap: 32px;
+    justify-content: center;
+    margin: 40px 0;
+}
+.card {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    width: 320px;
+    padding: 32px 24px;
+    text-align: center;
+    position: relative;
+    transition: box-shadow 0.3s;
+}
+.card:hover {
+    box-shadow: 0 4px 24px rgba(255,88,100,0.18);
+}
+.card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 18px;
+}
+.card h3 {
+    font-size: 24px;
+    color: #ff5864;
+    margin-bottom: 8px;
+}
+.card p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 18px;
+}
+.card .actions {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+.card .actions button {
+    background: #ff5864;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+.card .actions button:hover {
+    background: #ff7a8a;
+}
+
+.btn {
+    text-align: center;
+    margin-top: 30px;
+}
+.btn a {
+    display: inline-block;
+    padding: 12px 40px;
+    margin: 0 12px;
+    background-color: #ff5864;
+    color: #fff;
+    border-radius: 24px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: background 0.3s;
+}
+.btn a:hover {
+    background-color: #ff7a8a;
+    color: #fff0f6;
+}
+
+.footer {
+    background: #ff5864;
+    color: #fff;
+    padding: 32px 0 16px 0;
+    text-align: center;
+    margin-top: 40px;
+}
+.footer .social {
+    margin-bottom: 18px;
+}
+.footer .social i {
+    font-size: 28px;
+    margin: 0 10px;
+    color: #fff;
+    transition: color 0.3s;
+    cursor: pointer;
+}
+.footer .social i:hover {
+    color: #ff7a8a;
+}
+.footer .info ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: inline-block;
+}
+.footer .info li {
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: #fff;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.footer .info li:hover {
+    color: #fff0f6;
+}
